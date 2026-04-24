@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Chapters | Premium Books</title>
+    <style>
+        /* CSS STYLING */
+        :root {
+            --burgundy: #58181f; /* Deep Velvet Red */
+            --gold: #c5a059;     /* Elegant Gold */
+            --cream: #fdfaf6;    /* Paper/Cream background */
+            --dark: #1a1a1a;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cream);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* 1. Intro Header */
+        header {
+            background-color: var(--burgundy);
+            color: var(--gold);
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            color: white;
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        /* 2. Content Section */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--burgundy);
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 10px;
+            margin-bottom: 40px;
+        }
+
+        /* 3. Project/Book Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .book-card {
+            background: white;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .book-card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Sample Images Styling */
+        .book-card img {
+            width: 100%;
+            height: 400px; /* Adjust height as needed */
+            object-fit: cover; /* Keeps images from looking stretched */
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .book-card h3 {
+            margin: 15px 0 5px 0;
+            color: var(--burgundy);
+        }
+
+        .book-card p {
+            padding: 0 15px;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--burgundy);
+            font-size: 1.2rem;
+        }
+
+        /* 4. Contact & Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            margin-top: 50px;
+        }
+
+        footer h2 {
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            margin-bottom: 30px;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px 20px;
+            border: 1px solid var(--gold);
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: var(--gold);
+            color: var(--dark);
+        }
+
+        .phone-number {
+            display: block;
+            margin-top: 25px;
+            font-size: 1.3rem;
+            color: var(--gold);
+        }
+
+        .copyright {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Velvet Chapters</h1>
+        <p>Premium books for the modern collector.</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        
+        <div class="project-grid">
+            
+            <div class="book-card">
+                <img src="images.jfif" alt="Sample Book One">
+                <h3>The Midnight Anthology</h3>
+                <p>A collection of mysterious short stories for late-night reading.</p>
+                <div class="price">$19.00</div>
+            </div>
+
+            <div class="book-card">
+                <img src="Poetry-101_PRH_Site_1200x628.jpg" alt="Sample Book Two">
+                <h3>Classic Poetry Set</h3>
+                <p>Hand-bound editions of history's greatest romantic poets.</p>
+                <div class="price">$35.00</div>
+            </div>
+
+            <div class="book-card">
+                <img src="The Journey.webp" alt="Sample Book Three">
+                <h3>The Artist's Journey</h3>
+                <p>A premium hardcover featuring sketches and design tips.</p>
+                <div class="price">$42.00</div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <h2>Connect With Me</h2>
+        <div class="contact-info">
+            <p>Interested in buying or collaborating? Find me on social media!</p>
+            
+            <div class="social-links">
+                <a href="https://facebook.com/yourusername" target="_blank">Facebook</a>
+                <a href="https://instagram.com/yourusername" target="_blank">Instagram</a>
+            </div>
+
+            <span class="phone-number">📞 WhatsApp/Call: +1 (555) 123-4567</span>
+        </div>
+
+        <div class="copyright">
+            &copy; 2026 Velvet Chapters | Created for Class Task
+        </div>
+    </footer>
+
+</body>
+</html>
